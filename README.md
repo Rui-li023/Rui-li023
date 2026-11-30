@@ -15,12 +15,16 @@
 ## 🙋 Hello
 
 <p>✍️&nbsp;&nbsp;I'm <b>Rui Li</b> (李锐)</p>
-<p>&emsp;&emsp;🎓&nbsp;&nbsp;First-year joint Ph.D. student at <b>Harbin Institute of Technology</b> &amp; <b>Shanghai AI Laboratory</b>,</p>
+<p>&emsp;&emsp;🎓&nbsp;&nbsp;First-year Ph.D. student at <b>Harbin Institute of Technology</b>,</p>
 <p>&emsp;&emsp;&emsp;&emsp;&emsp;advised by Prof. <a href="https://homepage.hit.edu.cn/wangmengzuo">Wangmeng Zuo</a> and Dr. <a href="https://scholar.google.com/citations?user=Ox6SxpoAAAAJ">Dongzhan Zhou</a>.</p>
 <p>&emsp;&emsp;🏫&nbsp;&nbsp;B.Eng. in Computer Science and Technology, <b>Central South University</b> (2021 – 2025).</p>
 <p>&emsp;&emsp;🔬&nbsp;&nbsp;Research interests: <b>AI for Science (AI4Sci)</b> and <b>Embodied AI</b> — scientific embodied agents,<br>&emsp;&emsp;&emsp;&emsp;&emsp;robot simulation &amp; benchmarks, tactile / vision-language-action manipulation.</p>
 <p>&emsp;&emsp;📄&nbsp;&nbsp;Publications, news and more about me → <a href="https://rui-li023.github.io/"><b>rui-li023.github.io</b></a></p>
 <p>&emsp;&emsp;📫&nbsp;&nbsp;Always happy to chat about research or collaborations — just drop me an <a href="mailto:lirui.work0@gmail.com">email</a>.</p>
+
+💼 实习经历:
+
+<p>&emsp;&emsp;🏢&nbsp;&nbsp;<b>Shanghai AI Laboratory</b> — Research Intern&emsp;(24.11 – 26.10)</p>
 
 💪 常用技术栈:
 
